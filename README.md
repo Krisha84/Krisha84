@@ -17,7 +17,6 @@ Full-Stack & Backend Developer · Microservices · AI/ML Enthusiast
 - 💻 Building scalable **REST APIs**, **microservices**, and **full-stack web apps** with **ASP.NET Core**, **Node.js**, **Express**, and **React.js**.
 - 🤖 Exploring **Computer Vision & Applied ML** using **Python**, **OpenCV**, **MediaPipe**, **PyTorch**, and **Scikit-learn**.
 - ⚡ Focused on **DSA**, **System Design**, **event-driven messaging (RabbitMQ)**, and **caching (Redis)**.
-- 📍 Based in **Rajkot, Gujarat** · Languages: English, Hindi, Gujarati.
 
 ---
 
