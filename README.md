@@ -83,9 +83,3 @@ Full-Stack & Backend Developer · Microservices · AI/ML Enthusiast
 | **CabBook** | `ASP.NET Core Web API` `SQL Server` `RabbitMQ` `Redis` | Microservices backend with async messaging, Redis caching, centralized logging, and exception handling. |
 | **CardioCare** | `Python` `Pandas` `Scikit-learn` `Streamlit` | Heart disease prediction pipeline with EDA, feature engineering, multi-model evaluation, and interactive UI. |
 | **BookHaven** | `MongoDB` `Express.js` `React.js` `Node.js` | MERN Stack web application with CRUD workflows. |
-
----
-
-## 🏆 Hackathons & Certifications
-- **CodeArena 1.0** — 24-Hour Hackathon Participant
-- **IIRS-ISRO** — AI/ML for GeoData Analysis Course Completion Certificate
